@@ -9,5 +9,7 @@
 | `Guang Hua Liang`   | `guanghua` | `ualbertagit123`     |
 | `Osman Akman`       | `oakman`   | `MoonTzu76`          |
 ## Project Part 2
-[[User Stories]]  
-[[CRC Cards]]
+### 1. [[Product Backlog]]
+### 2. CRC Cards
+### 3. UI Mockups - Figma
+### 4. Storyboard
