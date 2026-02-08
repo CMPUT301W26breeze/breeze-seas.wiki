@@ -1,6 +1,3 @@
-# The User (Entrant)
-
-
 
 User Story Code | User Story Description | Risk Level | Story Points   ( 13 max)
 -- | -- | -- | --
