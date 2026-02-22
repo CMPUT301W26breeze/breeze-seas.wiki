@@ -1,2 +1,1 @@
-yes
-[UI Mockups](UI Mockups)
+[[UI Mockups]]
