@@ -11,5 +11,5 @@
 ## Project Part 2
 ### 1. [[Product Backlog]]
 ### 2. CRC Cards
-### 3. UI Mockups - Figma
+### 3. [[UI Mockups]]
 ### 4. Storyboard
