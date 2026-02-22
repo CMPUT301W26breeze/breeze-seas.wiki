@@ -1,2 +1,2 @@
-UI Mockups created with Figma
+# UI Mockups
 
