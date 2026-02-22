@@ -1,2 +1,2 @@
 yes
-[UI Mockups](aaa)
+[UI Mockups](UI Mockups)
