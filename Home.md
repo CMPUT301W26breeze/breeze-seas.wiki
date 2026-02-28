@@ -14,6 +14,9 @@
 ### 3. [Storyboard](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-2-%E2%80%90-Storyboard)
 ### 4. [UI Mockups](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-2-%E2%80%90-UI-Mockups)
 
+## Project Part 3
+### 1. [In Progress]()
+
 ## Work Log
 ### [Work Log](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Work-Log)
 
