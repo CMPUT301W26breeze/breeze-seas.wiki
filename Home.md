@@ -9,7 +9,7 @@
 | `Guang Hua Liang`   | `guanghua` | `ualbertagit123`     |
 | `Osman Akman`       | `oakman`   | `MoonTzu76`          |
 ## Project Part 2
-### 1. [Product Backlog](PART 2 - Product Backlog)
-### 2. [CRC Cards]()
-### 3. [Storyboard]()
-### 4. [UI Mockups]()
+### 1. [Product Backlog](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-2-%E2%80%90-Product-Backlog)
+### 2. [CRC Cards](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-2-%E2%80%90-CRC-Cards)
+### 3. [Storyboard](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-2-%E2%80%90-Storyboard)
+### 4. [UI Mockups](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-2-%E2%80%90-UI-Mockups)
