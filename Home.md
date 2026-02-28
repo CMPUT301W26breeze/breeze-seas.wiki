@@ -15,4 +15,6 @@
 ### 4. [UI Mockups](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-2-%E2%80%90-UI-Mockups)
 
 ## Meeting Minutes
-### 1. [2026 Feb 5th]()
+### 1. [2026 Feb 5th](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/2026-Feb-5th-%E2%80%90-Meeting-Minutes)
+### 2. [2026 Feb 12th](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/2026-Feb-12th-%E2%80%90-Meeting-Minutes)
+### 3. [2026 Feb 26th](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/2026-Feb-26th-%E2%80%90-Meeting-Minutes)
