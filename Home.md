@@ -9,7 +9,7 @@
 | `Guang Hua Liang`   | `guanghua` | `ualbertagit123`     |
 | `Osman Akman`       | `oakman`   | `MoonTzu76`          |
 ## Project Part 2
-### 1. [[Product Backlog]]
-### 2. [[CRC Cards]]
-### 3. [[UI Mockups]]
-### 4. [[Storyboard]]
+### 1. [[PART 2 - Product Backlog]]
+### 2. [[PART 2 - CRC Cards]]
+### 3. [[PART 2 - Storyboard]]
+### 4. [[PART 2 - UI Mockups]]
