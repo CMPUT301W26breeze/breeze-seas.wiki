@@ -13,3 +13,6 @@
 ### 2. [CRC Cards](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-2-%E2%80%90-CRC-Cards)
 ### 3. [Storyboard](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-2-%E2%80%90-Storyboard)
 ### 4. [UI Mockups](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-2-%E2%80%90-UI-Mockups)
+
+## Meeting Minutes
+### 1. [2026 Feb 5th]()
