@@ -2,6 +2,7 @@
 ## Feb 5th - Feb 11th
 ### Abhinav Bhattarai
 ### Ahmed Jama
+- Developed CRC cards for the User (abstract), Organizer (subclass), and Admin (subclass) roles
 ### Alan Yu
 ### Bryant Liu
 - Worked on CRC cards for `EventWaitingList` and `QRCode`
@@ -11,6 +12,9 @@
 ## Feb 12th - Feb 25th (includes Reading Week)
 ### Abhinav Bhattarai
 ### Ahmed Jama
+- Designed initial UI mockups in Figma
+- Implemented the Welcome Page and Sign-Up interface designs
+- Formalized the preliminary class structure for the application
 ### Alan Yu
 ### Bryant Liu
 - Made python script to bulk upload user stories issues
@@ -20,6 +24,8 @@
 ## Feb 26th - Mar 4th
 ### Abhinav Bhattarai
 ### Ahmed Jama
+- Continued refining the UI mockups in Figma to improve layout consistency and user flow
+- Finalized CRC cards. 
 ### Alan Yu
 ### Bryant Liu
 ### Guang Hua Liang
