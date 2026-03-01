@@ -21,8 +21,8 @@
 - Made python script to bulk upload user stories issues
 ### Guang Hua Liang
 - Worked on User and Admin CRC cards
-- Worked on UI mockups for User and Admin UI
-- Created and finalized the User and Admin portion of the storyboard
+- Worked on UI mockups for Profile and Admin UI
+- Created and finalized the Profile and Admin portion of the storyboard
 ### Osman Akman
 
 ## Feb 26th - Mar 4th
