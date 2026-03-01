@@ -7,6 +7,7 @@
 ### Bryant Liu
 - Worked on CRC cards for `EventWaitingList` and `QRCode`
 ### Guang Hua Liang
+- Worked on CRC cards for Organizer
 ### Osman Akman
 
 ## Feb 12th - Feb 25th (includes Reading Week)
@@ -19,6 +20,9 @@
 ### Bryant Liu
 - Made python script to bulk upload user stories issues
 ### Guang Hua Liang
+- Worked on User and Admin CRC cards
+- Worked on UI mockups for User and Admin UI
+- Created and finalized the User and Admin portion of the storyboard
 ### Osman Akman
 
 ## Feb 26th - Mar 4th
