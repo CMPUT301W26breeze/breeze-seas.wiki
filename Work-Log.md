@@ -10,7 +10,7 @@
 ### Guang Hua Liang
 - Worked on CRC cards for Organizer
 ### Osman Akman
-
+- Worked on CRC cards for QR Codes and determined risk levels and story points
 ## Feb 12th - Feb 25th (includes Reading Week)
 ### Abhinav Bhattarai
 ### Ahmed Jama
@@ -27,6 +27,7 @@
 - Worked on UI mockups for Profile and Admin UI
 - Created and finalized the Profile and Admin portion of the storyboard
 ### Osman Akman
+- Worked on storyboards for event lists page, create event, and event details
 
 ## Feb 26th - Mar 4th
 ### Abhinav Bhattarai
