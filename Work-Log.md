@@ -4,6 +4,7 @@
 ### Ahmed Jama
 - Developed CRC cards for the User (abstract), Organizer (subclass), and Admin (subclass) roles
 ### Alan Yu
+- Worked on CRC cards for Notification Service, Notification DB
 ### Bryant Liu
 - Worked on CRC cards for `EventWaitingList` and `QRCode`
 ### Guang Hua Liang
