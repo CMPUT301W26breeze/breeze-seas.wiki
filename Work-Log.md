@@ -1,6 +1,7 @@
 # Work Log
 ## Feb 5th - Feb 11th
 ### Abhinav Bhattarai
+- Worked on CRC cards for Organizer functionalities and determined risk levels
 ### Ahmed Jama
 - Developed CRC cards for the User (abstract), Organizer (subclass), and Admin (subclass) roles
 ### Alan Yu
@@ -13,6 +14,9 @@
 - Worked on CRC cards for QR Codes and determined risk levels and story points
 ## Feb 12th - Feb 25th (includes Reading Week)
 ### Abhinav Bhattarai
+- Worked on notification-related CRC cards
+- Designed Figma UI elements for Organizer and Entrant notifications
+- Wrote description for some event organization UI mockups
 ### Ahmed Jama
 - Designed initial UI mockups in Figma
 - Implemented the Welcome Page and Sign-Up interface designs
@@ -31,6 +35,7 @@
 
 ## Feb 26th - Mar 4th
 ### Abhinav Bhattarai
+- Worked on Android UI for waiting and invitation list from the organizer side
 ### Ahmed Jama
 - Continued refining the UI mockups in Figma to improve layout consistency and user flow
 - Finalized CRC cards. 
