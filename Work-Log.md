@@ -18,6 +18,8 @@
 - Implemented the Welcome Page and Sign-Up interface designs
 - Formalized the preliminary class structure for the application
 ### Alan Yu
+- Helper for User Story Table
+- Worked on UI mockups for Profile and Admin UI
 ### Bryant Liu
 - Made python script to bulk upload user stories issues
 ### Guang Hua Liang
