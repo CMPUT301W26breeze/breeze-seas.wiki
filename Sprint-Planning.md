@@ -1,10 +1,14 @@
-# Sprint Planning and Reviews
+## Sprint Summary
 
-This document records the sprint planning and development progress for the Breeze-Seas project.
+| Sprint | Dates | Goal | Status |
+|------|------|------|------|
+| Sprint 1 | Feb 5 – Feb 11 | Project setup and design planning | Completed |
+| Sprint 2 | Feb 12 – Feb 25 | Finalize architecture and UI design | Completed |
+| Sprint 3 | Feb 26 – Mar 4 | Begin implementing core UI components | In Progress |
+| Sprint 4 | Mar 5 – Mar 11 | Continue UI implementation and integrate core logic for checkpoint stories | In Progress |
 
-The team follows weekly development sprints aligned with lab sessions. Each sprint defines a goal, the user stories being worked on, and the responsible team members.
 
-Stories marked **✓** were prioritized for the **Half-Way Checkpoint** milestone.
+Stories marked **✓** were prioritized for the Half-Way Checkpoint milestone.
 
 ---
 
@@ -141,3 +145,5 @@ Development continues on the prototype interface while preparing the system stru
 The prototype interface continues to evolve as screens and interactions are implemented.
 
 </details>
+
+
