@@ -1,18 +1,21 @@
 # Breeze-Seas Project Wiki
 
-This wiki contains the planning, design, and development documentation for the Breeze-Seas event management Android application.
+This wiki contains the planning, design, and development documentation for the **Breeze-Seas Event Management Application** developed for CMPUT 301.
+
+The purpose of this wiki is to document the system design, project planning, and development progress throughout the project lifecycle.
 
 ---
 
 ## Table of Contents
 - [Team Members](#team-members)
 - [Project Documentation](#project-documentation)
-- [Work Log](#work-log)
+- [Development Records](#development-records)
+- [Sprint Planning](#sprint-planning)
 - [Meeting Minutes](#meeting-minutes)
 
 ---
 
-## Team Members
+# Team Members
 
 | Student Name | CCID | GitHub |
 |--------------|------|--------|
@@ -25,27 +28,64 @@ This wiki contains the planning, design, and development documentation for the B
 
 ---
 
-## Project Documentation
+# Project Documentation
 
-### Part 2
-1. [Product Backlog](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-2-%E2%80%90-Product-Backlog)  
-2. [CRC Cards](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-2-%E2%80%90-CRC-Cards)  
-3. [Storyboard](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-2-%E2%80%90-Storyboard)  
+## Part 2 – System Planning and Design
+
+1. [Product Backlog](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-2-%E2%80%90-Product-Backlog)
+
+2. [CRC Cards](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-2-%E2%80%90-CRC-Cards)
+
+3. [Storyboard](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-2-%E2%80%90-Storyboard)
+
 4. [UI Mockups](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-2-%E2%80%90-UI-Mockups)
 
-### Part 3
-1. [In Progress]()
+---
+
+## Part 3 – Prototype Development
+
+1. [TA Feedback Response](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/TA-Feedback-Response)
+
+2. [UML Class Diagram](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/UML-Class-Diagram)
+
+3. [Updated Product Backlog](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Product-Backlog)
+
+4. [Updated UI Mockups and Storyboards](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/UI-Mockups)
 
 ---
+
+# Development Records
 
 ## Work Log
 
-- [Work Log](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Work-Log)
+Weekly record of team contributions and development activities.
+
+[Work Log](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Work-Log)
 
 ---
 
-## Meeting Minutes
+## Sprint Planning
 
-1. [2026 Feb 5th](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/2026-Feb-5th-%E2%80%90-Meeting-Minutes)  
-2. [2026 Feb 12th](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/2026-Feb-12th-%E2%80%90-Meeting-Minutes)  
-3. [2026 Feb 26th](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/2026-Feb-26th-%E2%80%90-Meeting-Minutes)
+Records of sprint planning sessions and assigned user stories.
+
+[Sprint Planning](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Sprint-Planning)
+
+---
+
+# Meeting Minutes
+
+Meeting minutes documenting project discussions, decisions, and planning.
+
+1. [Meeting Minutes — February 5, 2026](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/2026-Feb-5th-%E2%80%90-Meeting-Minutes)
+
+2. [Meeting Minutes — February 12, 2026](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/2026-Feb-12th-%E2%80%90-Meeting-Minutes)
+
+3. [Meeting Minutes — February 26, 2026](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/2026-Feb-26th-%E2%80%90-Meeting-Minutes)
+
+---
+
+# Repository
+
+All project source code and documentation are maintained in the project repository.
+
+https://github.com/CMPUT301W26breeze/breeze-seas
