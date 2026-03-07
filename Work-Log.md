@@ -44,7 +44,7 @@ This document records the work completed by each team member during development.
 | Abhinav Bhattarai | Worked on Android UI for waiting and invitation list from the organizer side |
 | Ahmed Jama | Continued refining the UI mockups in Figma to improve layout consistency and user flow; finalized CRC cards |
 | Alan Yu | |
-| Bryant Liu | |
+| Bryant Liu | Created Android UI to view list of signup-able events |
 | Guang Hua Liang | |
 | Osman Akman | |
 
