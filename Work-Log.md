@@ -43,7 +43,7 @@ This document records the work completed by each team member during development.
 |------|--------------|
 | Abhinav Bhattarai | Worked on Android UI for waiting and invitation list from the organizer side |
 | Ahmed Jama | Continued refining the UI mockups in Figma to improve layout consistency and user flow; finalized CRC cards |
-| Alan Yu | |
+| Alan Yu | Worked on Android UI for Create Event Page|
 | Bryant Liu | Created Android UI to view list of signup-able events |
 | Guang Hua Liang | |
 | Osman Akman | |
@@ -59,7 +59,7 @@ This document records the work completed by each team member during development.
 |------|--------------|
 | Abhinav Bhattarai | |
 | Ahmed Jama | |
-| Alan Yu | |
+| Alan Yu |Finalize the Create a new event and generate a unique promotional QR code, Set a registration period (start and end dates), OPTIONALLY limit the number of entrants who can join the waiting list. And added GitHub Auto Webhook with Discord channel. |
 | Bryant Liu | |
 | Guang Hua Liang | |
 | Osman Akman | |
