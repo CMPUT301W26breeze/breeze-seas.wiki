@@ -104,7 +104,7 @@ Integrate UI components with application logic and prepare the milestone prototy
 | Member | User Stories |
 |------|------|
 | **Bryant Liu** | ✓ Event browsing interface<br>✓ Join/leave waiting list functionality |
-| **Ahmed Jama** | ✓ Ticket history interface<br>✓ Accept/decline invitation flow<br>✓ Replacement draw logic |
+| **Ahmed Jama** | ✓ Ticket history interface<br>✓ Accept/decline invitation flow<br>✓ Replacement user notify |
 | **Alan Yu** | ✓ Event creation logic<br>✓ Registration configuration<br>✓ Waiting list capacity configuration |
 | **Abhinav Bhattarai** | ✓ Organizer waiting list interface<br>✓ Lottery interface<br>✓ Replacement draw functionality |
 | **Osman Akman** | ✓ User profile management<br>✓ Notification preferences<br>✓ Profile editing |
