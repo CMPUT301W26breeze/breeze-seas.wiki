@@ -1,124 +1,148 @@
-## Sprint Summary
+# Sprint Planning
+
+This document records weekly sprint goals, assigned user stories, and development progress.  
+Riskier features and core system functionality were prioritized early in development.
+
+---
+
+# Sprint Summary
 
 | Sprint | Dates | Goal | Status |
 |------|------|------|------|
 | Sprint 1 | Feb 5 – Feb 11 | Project setup and design planning | Completed |
 | Sprint 2 | Feb 12 – Feb 25 | Finalize architecture and UI design | Completed |
 | Sprint 3 | Feb 26 – Mar 4 | Implement core UI components for milestone stories | Completed |
-| Sprint 4 | Mar 5 – Mar 11 | Integrate UI with application logic for milestone stories | Completed |
+| Sprint 4 | Mar 5 – Mar 13 | Integrate UI with application logic and complete milestone prototype | Completed |
 
-Stories marked **✓** were prioritized for the Half-Way Checkpoint milestone.
-
----
-
-<details>
-<summary><strong>Sprint 1 — Project Setup (Feb 5 – Feb 11)</strong></summary>
-
-### Sprint Goal
-Establish project structure and complete initial design planning.
-
-### Work Completed
-- Created CRC cards for core system classes
-- Defined responsibilities and collaborators for major components
-- Created initial UI mockups using Figma
-- Organized the GitHub repository
-- Uploaded user stories as GitHub Issues
-- Assigned risk levels and story points
-
-### Outcome
-The team established the system design and project structure necessary to begin implementation.
-
-</details>
+Stories marked **✓** represent higher-risk or milestone-critical requirements.
 
 ---
 
-<details>
-<summary><strong>Sprint 2 — Design Refinement (Feb 12 – Feb 25)</strong></summary>
+# Sprint 1 — Project Setup (Feb 5 – Feb 11)
 
-### Sprint Goal
-Refine system design and prepare the project for implementation.
+## Sprint Goal
+Establish project structure and plan the system architecture.
 
-### Work Completed
-- Expanded and refined CRC cards
-- Created storyboard sequences
-- Continued developing UI mockups in Figma
-- Organized GitHub issues and development priorities
-- Assigned responsibilities to each team member
+## Weekly SCRUM Focus
+- Define responsibilities of core classes
+- Identify high-risk areas of the system
+- Organize development workflow and repository
 
-### Outcome
-The system architecture and UI design were finalized, allowing development of the prototype to begin.
+## Work Completed
+- CRC cards created for major system components
+- GitHub repository structure established
+- User stories uploaded as GitHub Issues
+- Risk levels and story points assigned
 
-</details>
+## Outcome
+The team established the architectural design needed to begin implementation.
 
 ---
 
-<details>
-<summary><strong>Sprint 3 — Core UI Implementation (Feb 26 – Mar 4)</strong></summary>
+# Sprint 2 — Design Refinement (Feb 12 – Feb 25)
 
-### Sprint Goal
-Implement the main user interface structure and navigation flow for the application.
+## Sprint Goal
+Finalize system architecture and UI design.
 
-### Stories Implemented
+## Weekly SCRUM Focus
+- Expand CRC cards and responsibilities
+- Develop UI mockups and storyboard flows
+- Prepare development environment
 
-**Bryant Liu**
+## Work Completed
+- Expanded CRC cards
+- Completed storyboard flows
+- Created UI mockups in Figma
+- Organized GitHub issues and task assignments
+
+## Outcome
+The system architecture and UI design were finalized and ready for development.
+
+---
+
+# Sprint 3 — Core UI Implementation (Feb 26 – Mar 4)
+
+## Sprint Goal
+Implement the main UI structure and navigation for the application.
+
+## Risk-Prioritized Stories
+
+### Bryant Liu
 - ✓ **US 01.01.03** — See a list of events to join  
 - ✓ **US 01.01.01** — Join the waiting list for a specific event  
 - ✓ **US 01.01.02** — Leave the waiting list for a specific event  
 
-**Ahmed Jama**
-- ✓ **US 01.02.03** — Have a history of events registered for, whether selected or not  
-- ✓ **US 01.05.02** — Accept the invitation to register/sign up when chosen  
-- ✓ **US 01.05.03** — Decline an invitation when chosen  
-- ✓ **US 01.05.01** — Understand they have another chance to be chosen if a selected user declines (Replacement Draw)
+### Ahmed Jama
+- ✓ **US 01.02.03** — View event registration history  
+- ✓ **US 01.05.02** — Accept invitation when selected  
+- ✓ **US 01.05.03** — Decline invitation when selected  
+- ✓ **US 01.05.01** — Replacement draw opportunity  
 
-**Alan Yu**
-- ✓ **US 02.01.01** — Create a new event and generate a unique promotional QR code  
-- ✓ **US 02.01.04** — Set a registration period (start and end dates)  
-- ✓ **US 02.03.01** — Optionally limit the number of entrants who can join the waiting list  
+### Alan Yu
+- ✓ **US 02.01.01** — Create event with QR code  
+- ✓ **US 02.01.04** — Configure registration period  
+- ✓ **US 02.03.01** — Optional waiting list capacity limit  
 
-**Abhinav Bhattarai**
-- ✓ **US 02.02.01** — View the list of entrants on the waiting list  
-- ✓ **US 02.05.02** — Sample a specified number of attendees to invite (Run Lottery)  
-- ✓ **US 02.05.03** — Draw a replacement applicant if someone declines  
-- ✓ **US 02.06.01** — View chosen entrants who are invited (Pending)  
-- ✓ **US 02.06.02** — View cancelled entrants (Declined)  
-- ✓ **US 02.06.03** — View the final list of enrolled entrants (Attending)
+### Abhinav Bhattarai
+- ✓ **US 02.02.01** — View waiting list entrants  
+- ✓ **US 02.05.02** — Run lottery draw  
+- ✓ **US 02.05.03** — Replacement draw  
 
-**Osman Akman**
-- ✓ **US 01.02.01** — Provide personal information (name, email, optional phone)  
+### Osman Akman
+- ✓ **US 01.02.01** — Provide personal information  
 - ✓ **US 01.02.02** — Update personal information  
-- ✓ **US 01.02.04** — Delete profile completely  
-- ✓ **US 01.04.03** — Opt out of receiving admin/organizer notifications  
-- ✓ **US 01.04.01 / 01.04.02** — Receive notifications when chosen or not chosen  
-- ✓ **US 02.05.01 / 02.07.01 / 02.07.02 / 02.07.03** — Organizer sends notifications to Waitlist, Selected, or Cancelled entrants  
+- ✓ **US 01.02.04** — Delete profile  
 
-**Guang Hua Liang**
+### Guang Hua Liang
 - ✓ **US 03.04.01** — Browse all events  
-- ✓ **US 03.08.01** — View system logs / notification logs  
+- ✓ **US 03.08.01** — View system logs  
 
-### Outcome
-The main UI flows and milestone user stories were implemented across the entrant, organizer, and admin roles.
-
-</details>
+## Outcome
+The primary UI screens and navigation flows for entrant, organizer, and admin roles were implemented.
 
 ---
 
-<details>
-<summary><strong>Sprint 4 — Prototype Completion (Mar 5 – Mar 11)</strong></summary>
+# Sprint 4 — Prototype Integration (Mar 5 – Mar 13)
 
-### Sprint Goal
-Connect implemented UI components with application logic and stabilize the prototype for the milestone checkpoint.
+## Sprint Goal
+Integrate UI with application logic and prepare the milestone prototype.
 
-### Work Completed
-- Integrated UI screens with application logic
-- Implemented ticket state transitions (waiting, invited, accepted, declined)
-- Connected organizer event management screens
-- Added notification and logging interfaces
-- Stabilized navigation and screen flows
+## Weekly SCRUM Focus
+- Connect UI components to Firestore data
+- Implement ticket status flows
+- Stabilize navigation and application logic
 
-### Outcome
-The milestone prototype now supports the key user flows for entrants, organizers, and administrators.
+## Risk-Prioritized Stories
 
-</details>
+### Bryant Liu
+- ✓ Event browsing interface
+- ✓ Join / Leave waiting list functionality
+
+### Ahmed Jama
+- ✓ Ticket history system
+- ✓ Accept / Decline invitation flow
+- ✓ Replacement draw ticket behavior
+
+### Alan Yu
+- ✓ Event creation logic
+- ✓ Registration configuration
+- ✓ Waiting list capacity configuration
+
+### Abhinav Bhattarai
+- ✓ Organizer waiting list interface
+- ✓ Lottery system implementation
+- ✓ Replacement draw interface
+
+### Osman Akman
+- ✓ User profile management
+- ✓ Notification preferences
+- ✓ Profile editing
+
+### Guang Hua Liang
+- ✓ Administrator event browsing
+- ✓ System log viewing interface
+
+## Outcome
+The milestone prototype supports key user flows for entrants, organizers, and administrators, including event discovery, waiting list management, ticket handling, and organizer lottery management.
 
 
