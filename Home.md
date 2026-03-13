@@ -83,3 +83,5 @@ Meeting minutes documenting project discussions, decisions, and planning.
 3. [Meeting Minutes — February 26, 2026](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/2026-Feb-26th-%E2%80%90-Meeting-Minutes)
 
 4. [Meeting Minutes — March 5, 2026](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/2026-Mar-5th-%E2%80%90-Meeting-Minutes)
+
+5. [Meeting Minutes — March 12, 2026](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/2026-Mar-12th-%E2%80%90-Meeting-Minutes)
