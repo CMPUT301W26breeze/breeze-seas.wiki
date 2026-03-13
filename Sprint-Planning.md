@@ -4,9 +4,8 @@
 |------|------|------|------|
 | Sprint 1 | Feb 5 – Feb 11 | Project setup and design planning | Completed |
 | Sprint 2 | Feb 12 – Feb 25 | Finalize architecture and UI design | Completed |
-| Sprint 3 | Feb 26 – Mar 4 | Begin implementing core UI components | In Progress |
-| Sprint 4 | Mar 5 – Mar 11 | Continue UI implementation and integrate core logic for checkpoint stories | In Progress |
-
+| Sprint 3 | Feb 26 – Mar 4 | Implement core UI components for milestone stories | Completed |
+| Sprint 4 | Mar 5 – Mar 11 | Integrate UI with application logic for milestone stories | Completed |
 
 Stories marked **✓** were prioritized for the Half-Way Checkpoint milestone.
 
@@ -54,95 +53,71 @@ The system architecture and UI design were finalized, allowing development of th
 ---
 
 <details>
-<summary><strong>Sprint 3 — UI Implementation (Feb 26 – Mar 4)</strong></summary>
+<summary><strong>Sprint 3 — Core UI Implementation (Feb 26 – Mar 4)</strong></summary>
 
 ### Sprint Goal
-Begin implementing the user interface components for the application prototype.
+Implement the main user interface structure and navigation flow for the application.
 
-### Work Focus
-This sprint focuses primarily on implementing the **UI structure and navigation flow** of the application. Backend functionality and Firestore integration will be added later.
-
-### Stories Being Worked On
+### Stories Implemented
 
 **Bryant Liu**
-- ✓ US 01.01.03 — See a list of events to join
-- ✓ US 01.01.01 — Join the waiting list
-- ✓ US 01.01.02 — Leave the waiting list
+- ✓ **US 01.01.03** — See a list of events to join  
+- ✓ **US 01.01.01** — Join the waiting list for a specific event  
+- ✓ **US 01.01.02** — Leave the waiting list for a specific event  
 
 **Ahmed Jama**
-- ✓ US 01.02.03 — Event registration history
-- ✓ US 01.05.02 — Accept invitation
-- ✓ US 01.05.03 — Decline invitation
-- ✓ US 01.05.01 — Replacement draw opportunity
+- ✓ **US 01.02.03** — Have a history of events registered for, whether selected or not  
+- ✓ **US 01.05.02** — Accept the invitation to register/sign up when chosen  
+- ✓ **US 01.05.03** — Decline an invitation when chosen  
+- ✓ **US 01.05.01** — Understand they have another chance to be chosen if a selected user declines (Replacement Draw)
 
 **Alan Yu**
-- ✓ US 02.01.01 — Create event with QR code
-- ✓ US 02.01.04 — Registration period
-- ✓ US 02.03.01 — Waiting list capacity limit
+- ✓ **US 02.01.01** — Create a new event and generate a unique promotional QR code  
+- ✓ **US 02.01.04** — Set a registration period (start and end dates)  
+- ✓ **US 02.03.01** — Optionally limit the number of entrants who can join the waiting list  
 
 **Abhinav Bhattarai**
-- ✓ US 02.02.01 — View waiting list entrants
-- ✓ US 02.05.02 — Run lottery
-- ✓ US 02.05.03 — Replacement draw
+- ✓ **US 02.02.01** — View the list of entrants on the waiting list  
+- ✓ **US 02.05.02** — Sample a specified number of attendees to invite (Run Lottery)  
+- ✓ **US 02.05.03** — Draw a replacement applicant if someone declines  
+- ✓ **US 02.06.01** — View chosen entrants who are invited (Pending)  
+- ✓ **US 02.06.02** — View cancelled entrants (Declined)  
+- ✓ **US 02.06.03** — View the final list of enrolled entrants (Attending)
 
 **Osman Akman**
-- ✓ US 01.02.01 — Provide personal information
-- ✓ US 01.02.02 — Update profile
-- ✓ US 01.06.01 — View event details via QR code
-- ✓ US 01.06.02 — Sign up using QR code
+- ✓ **US 01.02.01** — Provide personal information (name, email, optional phone)  
+- ✓ **US 01.02.02** — Update personal information  
+- ✓ **US 01.02.04** — Delete profile completely  
+- ✓ **US 01.04.03** — Opt out of receiving admin/organizer notifications  
+- ✓ **US 01.04.01 / 01.04.02** — Receive notifications when chosen or not chosen  
+- ✓ **US 02.05.01 / 02.07.01 / 02.07.02 / 02.07.03** — Organizer sends notifications to Waitlist, Selected, or Cancelled entrants  
 
 **Guang Hua Liang**
-- ✓ US 03.04.01 — Browse all events
-- ✓ US 03.08.01 — View notification/system logs
+- ✓ **US 03.04.01** — Browse all events  
+- ✓ **US 03.08.01** — View system logs / notification logs  
 
-### Status
-User interface screens and layouts are currently being implemented.
+### Outcome
+The main UI flows and milestone user stories were implemented across the entrant, organizer, and admin roles.
 
 </details>
 
 ---
 
 <details>
-<summary><strong>Sprint 4 — Continued Prototype Development (Mar 5 – Mar 11)</strong></summary>
+<summary><strong>Sprint 4 — Prototype Completion (Mar 5 – Mar 11)</strong></summary>
 
 ### Sprint Goal
-Continue implementing core UI components and begin connecting interface elements to application logic.
+Connect implemented UI components with application logic and stabilize the prototype for the milestone checkpoint.
 
-### Work Focus
-Development continues on the prototype interface while preparing the system structure for Firestore integration.
+### Work Completed
+- Integrated UI screens with application logic
+- Implemented ticket state transitions (waiting, invited, accepted, declined)
+- Connected organizer event management screens
+- Added notification and logging interfaces
+- Stabilized navigation and screen flows
 
-### Stories Being Worked On
-
-**Bryant Liu**
-- ✓ Event browsing interface
-- ✓ Join/leave waiting list UI
-
-**Ahmed Jama**
-- ✓ Ticket history interface
-- ✓ Accept/decline invitation interaction
-- ✓ Replacement draw notification interface
-
-**Alan Yu**
-- ✓ Event creation interface
-- ✓ Registration configuration
-- ✓ Waiting list capacity configuration
-
-**Abhinav Bhattarai**
-- ✓ Organizer waiting list interface
-- ✓ Lottery interface
-- ✓ Replacement draw interface
-
-**Osman Akman**
-- ✓ User profile interface
-- ✓ Profile editing interface
-- ✓ QR code event interaction
-
-**Guang Hua Liang**
-- ✓ Administrator event browsing
-- ✓ System log interface
-
-### Status
-The prototype interface continues to evolve as screens and interactions are implemented.
+### Outcome
+The milestone prototype now supports the key user flows for entrants, organizers, and administrators.
 
 </details>
 
