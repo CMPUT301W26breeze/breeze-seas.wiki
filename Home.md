@@ -44,11 +44,11 @@ The purpose of this wiki is to document the system design, project planning, and
 
 ## Part 3 – Prototype Development
 
-1. [TA Feedback Response](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/TA-Feedback-Response)
+1. [TA Feedback Response](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-3-TA-Feedback-Response)
 
-2. [UML Class Diagram](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/UML-Class-Diagram)
+2. [UML Class Diagram](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-3-UML-Class-Diagram)
 
-3. [Updated UI Mockups and Storyboards](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Updated-UI-Mockups)
+3. [Updated UI Mockups and Storyboards](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-3-Updated-UI-Mockups)
 
 ---
 
