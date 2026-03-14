@@ -77,7 +77,7 @@ This document records the work completed by each team member during development.
 | Ahmed Jama | Integrated the ticket data layer with the updated Firestore schema and improved navigation stability in the Tickets feature |
 | Alan Yu | Refined event creation flow and improved event model integration |
 | Bryant Liu | Improved event browsing interface and waiting list interaction reliability |
-| Guang Hua Liang | Improved administrator event browsing and system log interface |
+| Guang Hua Liang | Improved administrator event browsing and system log interface and worked on the UML diagram |
 | Osman Akman | Continued improvements to profile management and notification preferences |
 
 </details>
