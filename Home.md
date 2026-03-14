@@ -48,9 +48,7 @@ The purpose of this wiki is to document the system design, project planning, and
 
 2. [UML Class Diagram](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/UML-Class-Diagram)
 
-3. [Updated Product Backlog](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Updated-Product-Backlog)
-
-4. [Updated UI Mockups and Storyboards](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Updated-UI-Mockups)
+3. [Updated UI Mockups and Storyboards](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Updated-UI-Mockups)
 
 ---
 
