@@ -6,7 +6,7 @@ The purpose of this wiki is to document the system design, project planning, and
 
 ---
 
-## Table of Contents
+# Table of Contents
 - [Team Members](#team-members)
 - [Project Documentation](#project-documentation)
 - [Development Records](#development-records)
@@ -51,6 +51,22 @@ The purpose of this wiki is to document the system design, project planning, and
 3. [Storyboard](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-3-%E2%80%90-Storyboard)
 
 4. [UI Mockups](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-3-%E2%80%90-UI-Mockups)
+
+---
+
+## Part 4 – Final Checkpoint
+
+1. [Addressing TA Feedback](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-4-%E2%80%90-TA-Feedback)
+
+2. [Test Cases](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-4-%E2%80%90-Test-Cases)
+
+3. [Updated UML Class Diagram](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-4-%E2%80%90-UML-Class-Diagram)
+
+4. [Updated Product Backlog](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-4-%E2%80%90-Product-Backlog)
+
+5. [Updated UI Mockups and Storyboards](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-4-%E2%80%90-UI-Mockups)
+
+6. [Unfinished User Stories](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Unfinished-User-Stories)
 
 ---
 
