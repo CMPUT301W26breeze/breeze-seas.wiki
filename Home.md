@@ -64,8 +64,6 @@ The purpose of this wiki is to document the system design, project planning, and
 
 4. [Updated UI Mockups and Storyboards](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-4-%E2%80%90-UI-Mockups)
 
-5. [Unfinished User Stories](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Unfinished-User-Stories)
-
 ---
 
 # Development Records
