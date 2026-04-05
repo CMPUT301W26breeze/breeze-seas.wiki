@@ -33,11 +33,8 @@ The purpose of this wiki is to document the system design, project planning, and
 ## Part 2 – System Planning and Design
 
 1. [Product Backlog](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-2-%E2%80%90-Product-Backlog)
-
 2. [CRC Cards](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-2-%E2%80%90-CRC-Cards)
-
 3. [Storyboard](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-2-%E2%80%90-Storyboard)
-
 4. [UI Mockups](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-2-%E2%80%90-UI-Mockups)
 
 ---
@@ -45,11 +42,8 @@ The purpose of this wiki is to document the system design, project planning, and
 ## Part 3 – Prototype Development
 
 1. [TA Feedback Response](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-3-%E2%80%90-TA-Feedback-Response)
-
 2. [UML Class Diagram](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-3-%E2%80%90-UML-Class-Diagram)
-
 3. [Storyboard](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-3-%E2%80%90-Storyboard)
-
 4. [UI Mockups](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-3-%E2%80%90-UI-Mockups)
 
 ---
@@ -57,11 +51,8 @@ The purpose of this wiki is to document the system design, project planning, and
 ## Part 4 – Final Checkpoint
 
 1. [Addressing TA Feedback](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-4-%E2%80%90-TA-Feedback)
-
 2. [Updated UML Class Diagram](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-4-%E2%80%90-UML-Class-Diagram)
-
 3. [Updated Product Backlog](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-4-%E2%80%90-Product-Backlog)
-
 4. [Updated UI Mockups and Storyboards](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/Part-4-%E2%80%90-UI-Mockups)
 
 ---
@@ -89,11 +80,11 @@ Records of sprint planning sessions and assigned user stories.
 Meeting minutes documenting project discussions, decisions, and planning.
 
 1. [Meeting Minutes — February 5, 2026](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/2026-Feb-5th-%E2%80%90-Meeting-Minutes)
-
 2. [Meeting Minutes — February 12, 2026](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/2026-Feb-12th-%E2%80%90-Meeting-Minutes)
-
 3. [Meeting Minutes — February 26, 2026](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/2026-Feb-26th-%E2%80%90-Meeting-Minutes)
-
 4. [Meeting Minutes — March 5, 2026](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/2026-Mar-5th-%E2%80%90-Meeting-Minutes)
-
 5. [Meeting Minutes — March 12, 2026](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/2026-Mar-12th-%E2%80%90-Meeting-Minutes)
+6. [Meeting Minutes — March 19, 2026](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/2026-Mar-19th-%E2%80%90-Meeting-Minutes)
+7. [Meeting Minutes — March 26, 2026](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/2026-Mar-26th-%E2%80%90-Meeting-Minutes)
+8. [Meeting Minutes — April 2, 2026](https://github.com/CMPUT301W26breeze/breeze-seas/wiki/2026-Apr-2nd-%E2%80%90-Meeting-Minutes)
+8. 
